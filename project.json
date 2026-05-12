@@ -1,0 +1,20 @@
+{
+  "overview": "Alpha EditX is an All-in-One Creator Studio landing page featuring a sleek dark theme with pink-to-blue gradient accents. It showcases six powerful editing tools — Photo Editor, Video Editor, Reels Maker, AI Background Remover, Thumbnail Maker, and Status Video Editor — in an interactive card grid with a bold call-to-action section.",
+  "features": [
+    "Dark-themed landing page with gradient hero title",
+    "Six feature tool cards with hover animations",
+    "AI Background Remover and Reels Maker highlights",
+    "Call-to-action section with gradient styling",
+    "Responsive 3-column grid layout"
+  ],
+  "category": "creative-tools",
+  "tags": [
+    "creator",
+    "video-editor",
+    "photo-editor",
+    "landing-page",
+    "dark-theme",
+    "gradient"
+  ],
+  "last_updated": "2026-05-12T14:39:32.005Z"
+}
